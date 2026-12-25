@@ -1,10 +1,10 @@
 # Hi, I'm Md. Abdul Aziz Samrat 👋
 
-**Software Engineer · Laravel · React / Vue · TypeScript — Dhaka, Bangladesh**
+**Software Engineer · Laravel Backend & Vue/React Frontend — Dhaka, Bangladesh**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aziz-samrat)
 
-I build full-stack web apps — Laravel APIs on the back end, React / Vue on the front end — and I like keeping the code simple, professional, and business-logic-first.
+I build Laravel back ends with Vue/React front ends, and I like keeping the code simple, professional, and business-logic-first.
 
 ## 💼 Experience
 
@@ -26,12 +26,15 @@ I build full-stack web apps — Laravel APIs on the back end, React / Vue on the
 
 ## ⭐ Featured projects
 
+- **[sammart](https://github.com/xSAMRATx/sammart)** — Ecommerce: Laravel 13 API + React + TypeScript + Tailwind, cart, coupon, COD orders, admin dashboard
+- **[teamdesk](https://github.com/xSAMRATx/teamdesk)** — Multi-tenant HR SaaS: Laravel API + React + TypeScript + Tailwind
+- **[chat-support](https://github.com/xSAMRATx/chat-support)** — Real-time chat/support: Laravel 13 + React 19 + Reverb, typing, presence, read receipts
+- **[notifyhub](https://github.com/xSAMRATx/notifyhub)** — Go notification microservice: REST API, queue workers, retries, templates, Docker
+- **[ai-document-tool](https://github.com/xSAMRATx/ai-document-tool)** — DocMind: upload PDF/DOCX/TXT, extract, chunk, search, summarize and ask questions
+- **[laravel-element-flow](https://github.com/xSAMRATx/laravel-element-flow)** — Alt+click any element in a Laravel app and see its full flow (also on Packagist)
+- **[laravel-vue-lab](https://github.com/xSAMRATx/laravel-vue-lab)** — Learn Vue 3 inside Laravel 12, level by level (1–100)
 - **[role-based-authentication](https://github.com/xSAMRATx/role-based-authentication)** — Custom Laravel roles & permissions, built from scratch with no packages
-- **[LARAVEL_REACT_INERTIA_CRUD](https://github.com/xSAMRATx/LARAVEL_REACT_INERTIA_CRUD)** — Laravel + React + Inertia CRUD
-- **[User_Interface_Laravel_Inertia_Vue](https://github.com/xSAMRATx/User_Interface_Laravel_Inertia_Vue)** — Laravel + Inertia + Vue UI
-- **[erp_sales_module](https://github.com/xSAMRATx/erp_sales_module)** — ERP sales module (Laravel)
-- **[PROJECT](https://github.com/xSAMRATx/PROJECT)** — HTML/CSS/JS design builds: Amazon, YouTube & Google clones, parallax site, restaurant, university & music pages · [Live demo](https://xsamratx.github.io/PROJECT/)
-- **[portfolio](https://github.com/xSAMRATx/portfolio)** — My portfolio site: a single Laravel 12 project with a React 19 + TypeScript + Tailwind 4 frontend and a Sanctum-protected admin panel · [Live site](https://xsamratx.github.io/)
+- **[portfolio](https://github.com/xSAMRATx/portfolio)** — My portfolio site · [Live site](https://xsamratx.github.io/)
 
 ## 🎓 Education & training
 
