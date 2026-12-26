@@ -26,15 +26,16 @@ I build Laravel back ends with Vue/React front ends, and I like keeping the code
 
 ## ⭐ Featured projects
 
-- **[sammart](https://github.com/xSAMRATx/sammart)** — Ecommerce: Laravel 13 API + React + TypeScript + Tailwind, cart, coupon, COD orders, admin dashboard
-- **[teamdesk](https://github.com/xSAMRATx/teamdesk)** — Multi-tenant HR SaaS: Laravel API + React + TypeScript + Tailwind
+- **[sammart](https://github.com/xSAMRATx/sammart)** — SamMart ecommerce: Laravel 13 API + React 19 + TypeScript + Tailwind, variants, cart, coupon, COD + Stripe Checkout (webhook-verified), invoice PDF, admin dashboard
+- **[teamdesk](https://github.com/xSAMRATx/teamdesk)** — TeamDesk multi-tenant HR SaaS: Laravel 13 API + React 19 + TypeScript + Tailwind, workspaces, roles, attendance, leave, plan limits
 - **[chat-support](https://github.com/xSAMRATx/chat-support)** — Real-time chat/support: Laravel 13 + React 19 + Reverb, typing, presence, read receipts
 - **[notifyhub](https://github.com/xSAMRATx/notifyhub)** — Go notification microservice: REST API, queue workers, retries, templates, Docker
-- **[ai-document-tool](https://github.com/xSAMRATx/ai-document-tool)** — DocMind: upload PDF/DOCX/TXT, extract, chunk, search, summarize and ask questions
+- **[ai-document-tool](https://github.com/xSAMRATx/ai-document-tool)** — DocMind: upload PDF/DOCX/TXT, extract, chunk, search, extractive summarize and keyword Q&A with citations
 - **[laravel-element-flow](https://github.com/xSAMRATx/laravel-element-flow)** — Alt+click any element in a Laravel app and see its full flow (also on Packagist)
 - **[laravel-vue-lab](https://github.com/xSAMRATx/laravel-vue-lab)** — Learn Vue 3 inside Laravel 12, level by level (1–100)
 - **[role-based-authentication](https://github.com/xSAMRATx/role-based-authentication)** — Custom Laravel roles & permissions, built from scratch with no packages
-- **[portfolio](https://github.com/xSAMRATx/portfolio)** — My portfolio site · [Live site](https://xsamratx.github.io/)
+- **[erp_sales_module](https://github.com/xSAMRATx/erp_sales_module)** — ERP sales module: Laravel 13 + Tailwind, customers/products, multi-line sales, invoice, reports/CSV
+- **[portfolio](https://github.com/xSAMRATx/portfolio)** — My portfolio site with App Store-style feature slides for every project · [Live site](https://xsamratx.github.io/)
 
 ## 🎓 Education & training
 
@@ -44,7 +45,7 @@ I build Laravel back ends with Vue/React front ends, and I like keeping the code
 
 ## 📊 GitHub stats
 
-![Aziz's GitHub stats](https://github-readme-stats.vercel.app/api?username=xSAMRATx&show_icons=true&theme=dark)
+![Md. Abdul Aziz Samrat's GitHub stats](https://github-readme-stats.vercel.app/api?username=xSAMRATx&show_icons=true&theme=dark)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=xSAMRATx&layout=compact&theme=dark)
 
 ## 📫 Connect
